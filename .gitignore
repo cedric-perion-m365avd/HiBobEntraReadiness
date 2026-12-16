@@ -1,0 +1,26 @@
+# Sorties de l'inventaire
+HiBobReadiness/
+*.csv
+rapport-hibob-readiness.html
+
+# Journaux et transcriptions PowerShell
+*.log
+PowerShell_transcript*.txt
+
+# Resultats de tests et d'analyse
+TestResults/
+testResults.xml
+coverage.xml
+
+# Modules restaures localement
+Modules/
+
+# Editeurs
+.vscode/
+.idea/
+*.swp
+
+# Systeme
+Thumbs.db
+Desktop.ini
+.DS_Store
